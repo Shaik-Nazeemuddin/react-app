@@ -4,7 +4,7 @@ import ShowTask from './ShowTask';
 import { useNavigate } from 'react-router-dom';
 
 const Todosapi = () => {
-    const todoUrl = 'https://node-app-production-8f02.up.railway.app/todo';
+    const todoUrl = 'https://node-app-mu-taupe.vercel.app/todo';
     const [tasks, setTasks] = useState([]);
     const [loading, setLoading] = useState(true);
     const [dataProcessed, setDataProcessed] = useState(false);

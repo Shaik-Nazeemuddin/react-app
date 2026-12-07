@@ -4,7 +4,7 @@ export const fetchContacts = createAsyncThunk(
   "contacts/fetchContacts",
   async () => {
     const response = await fetch(
-      "https://node-app-production-8f02.up.railway.app/contacts"
+      "https://node-app-mu-taupe.vercel.app/contacts"
     );
 
     //return response.json();

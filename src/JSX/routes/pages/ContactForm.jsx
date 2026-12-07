@@ -39,7 +39,7 @@ const ContactForm = () => {
       return;
     }
 
-    await fetch("https://node-app-production-8f02.up.railway.app/contactform", {
+    await fetch("https://node-app-mu-taupe.vercel.app/contactform", {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(formData)

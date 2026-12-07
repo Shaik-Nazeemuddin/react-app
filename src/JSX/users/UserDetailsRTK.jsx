@@ -136,8 +136,8 @@ const UserDetailsRTK = () => {
                 {error && <h4>{error}</h4>}
                 <ul>
                     {users.map((user,index) => {
-                        return(<li key={user.firstname} style={{minHeight:'46px',textAlign:'left'}}>
-                            <span>{index+1}. {user.firstname} {(user.firstname === user.lastname) ? '' : user.lastname} ( <b>RegisteredUser</b> )</span>
+                        return(<li key={user.firstName} style={{minHeight:'46px',textAlign:'left'}}>
+                            <span>{index+1}. {user.firstName} {(user.firstName === user.lastName) ? '' : user.lastName} ( <b>RegisteredUser</b> )</span>
                         </li>)
                     })}
                 </ul>

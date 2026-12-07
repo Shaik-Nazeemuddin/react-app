@@ -1,7 +1,7 @@
 import React,{ useState,useRef,useImperativeHandle } from 'react';
 
 const FancyInput = ({ref}) => {
-    const[input,SetInput] = useState('');
+    const[input,setInput] = useState('');
     const inputRef = useRef(null);
 
     useImperativeHandle(ref,() => ({
@@ -12,11 +12,12 @@ const FancyInput = ({ref}) => {
                 inputRef.current.value = "";
             }
     }));
+    
     return(
         <input 
         type="text"
         value={input}
-        onChange={(e) => SetInput(e.target.value)}
+        onChange={(e) => setInput(e.target.value)}
         ref={inputRef} 
     />
   )

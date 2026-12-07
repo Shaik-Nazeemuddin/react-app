@@ -4,15 +4,15 @@ export const fetchUsers = createAsyncThunk(
   "registeredusers/fetchUsers",
   async () => {
     const response = await fetch(
-      "https://node-app-production-8f02.up.railway.app/users"
+      "https://node-app-mu-taupe.vercel.app/users"
     );
 
     const users = await response.json();
 
     // Keep only required fields
-    return users.map(({ firstname,lastname, email, mobile }) => ({
-      firstname,
-      lastname,
+    return users.map(({ firstName,lastName, email, mobile }) => ({
+      firstName,
+      lastName,
       email,
       mobile
     }));

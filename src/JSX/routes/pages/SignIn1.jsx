@@ -29,7 +29,7 @@ const SignIn1 = () => {
 
         // user validation at client side
         // try {
-        //     const res = await fetch('http://localhost:3000/users');
+        //     const res = await fetch('https://node-app-mu-taupe.vercel.app/users');
         //     const users = await res.json();
 
         //     const matchedUser = users.find(
@@ -49,7 +49,7 @@ const SignIn1 = () => {
         //     setError(true);
         // }
 
-        await fetch("http://localhost:3000/users/login", {
+        await fetch("https://node-app-mu-taupe.vercel.app/users/login", {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(user)
@@ -128,7 +128,7 @@ const SignIn = () => {
         try {
             setLoading(true);
 
-            const response = await fetch("http://localhost:3000/users/login", {
+            const response = await fetch("https://node-app-mu-taupe.vercel.app/users/login", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(user),
